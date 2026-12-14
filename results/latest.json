@@ -1,21 +1,21 @@
 {
   "status": "passed",
-  "started_at": "2026-12-07T13:37:10Z",
-  "commit": "bd6c7680c8f4",
-  "rto_seconds": 84,
+  "started_at": "2026-12-14T19:26:56Z",
+  "commit": "bcc151213364",
+  "rto_seconds": 81,
   "rto_budget_seconds": 600,
-  "data_loss_window_seconds": 6,
+  "data_loss_window_seconds": 2,
   "records_lost": 100,
   "records_expected": 20000,
   "records_restored": 20000,
   "checksum_expected": "bc54541f2ab04f4f48e2f66b6ae3e0e48130de660bbdc00875e7482ed285b1a6",
   "checksum_restored": "bc54541f2ab04f4f48e2f66b6ae3e0e48130de660bbdc00875e7482ed285b1a6",
-  "backup_object": "backups/20261207T133930Z.dump",
-  "restored_object": "backups/20261207T133930Z.dump",
+  "backup_object": "backups/20261214T192914Z.dump",
+  "restored_object": "backups/20261214T192914Z.dump",
   "phase_seconds": {
-    "initial_provision": 137,
-    "rebuild_and_restore": 83,
+    "initial_provision": 134,
+    "rebuild_and_restore": 80,
     "verification": 1
   },
-  "drill_total_seconds": 242
+  "drill_total_seconds": 235
 }
